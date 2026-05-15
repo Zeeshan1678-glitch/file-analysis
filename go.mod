@@ -1,0 +1,3 @@
+module github.com/RudrakshNanavaty/go-web-server
+
+go 1.26.2
